@@ -1,4 +1,7 @@
 # Blazor 8 Web Apps Tutorial
+## Using Git in Visual Studio Code
+[Source Control with Git in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)     
+This is a good resource to explain the different commands used in source control with Git in Visual Studio Code.  However it fails to explain how to put a full Blazor 8 project in a Git Repository.
 ## Visual Studio & Visual Studio Code
 1. A Blazor 8 App created in VS (Visual Studio) and added to a GitHub repository can be opened and run inside VS Code.
 2. A Blazor App created in VS Code and added to a GitHub repository cannot be opened in VS without requiring 27 changes be commited.
