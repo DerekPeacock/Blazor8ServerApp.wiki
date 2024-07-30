@@ -1,5 +1,7 @@
 # Blazor 8 Web Apps Tutorial
-
+## Visual Studio & Visual Studio Code
+1. A Blazor 8 App created in VS (Visual Studio) and added to a GitHub repository can be opened and run inside VS Code.
+2. A Blazor App created in VS Code and added to a GitHub repository cannot be opened in VS without requiring 27 changes be commited.
 ## Visual Studio Code 
 ### Creating a new Blazor 8 Web App
 [YoutTube Video: Visual Studio Code Blazor 8](https://www.youtube.com/watch?v=w471kefKdRc&ab_channel=GavinLon)
