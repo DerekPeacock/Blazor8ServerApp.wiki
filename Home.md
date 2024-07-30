@@ -6,5 +6,5 @@
 2. In the terminal window Type **dotnet --info** to see all the .NET version installed
 3. Make sure that you are in your source folder (cd source)
 4. Type **dotnet new blazor -o ProjectName**
-5. Type dotnet run and then click on the local host link
+5. Type **dotnet run** and then click on the local host link
 
