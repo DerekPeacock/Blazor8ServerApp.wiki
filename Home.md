@@ -15,6 +15,6 @@ This is a good resource to explain the different commands used in source control
 4. Type **dotnet new blazor -o ProjectName**
 5. Type **dotnet run** and then click on the local host link
 ## Blazor Projects
-1. **MammalsOfTheUK:** is a clone of Eduardo's Blazor 7 Server App with SQLite DB and example plages
+1. **MammalsOfTheUK:** is a clone of Eduardo's Blazor 7 Server App with SQLite DB and Mammals Index & Details
 2. UK_Mammals: Blazor 8 App with no pages added
-3. UK_MammalsDP: Blazor 7 App with Mammal page and db
+3. UK_MammalsDP: Blazor 7 App with Mammals Index page and db
