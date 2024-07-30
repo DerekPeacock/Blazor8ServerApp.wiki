@@ -7,6 +7,7 @@ This is a good resource to explain the different commands used in source control
 2. A Blazor App created in VS Code and added to a GitHub repository cannot be opened in VS without requiring 27 changes be commited.
 ## Visual Studio Code 
 ### Creating a new Blazor 8 Web App
+![Image YouTube Video](https://github.com/DerekPeacock/Blazor8ServerApp/blob/master/wwwroot/images/wiki/VSCode%20Video%201.jpg){https://github.com/DerekPeacock/Blazor8ServerApp/blob/master/wwwroot/images/wiki/VSCode%20Video%201.jpg}
 [YoutTube Video: Visual Studio Code Blazor 8](https://www.youtube.com/watch?v=w471kefKdRc&ab_channel=GavinLon)
 1. Make sure .NET 8.0 has been installed
 2. In the terminal window Type **dotnet --info** to see all the .NET version installed
