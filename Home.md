@@ -16,7 +16,7 @@ This is a good resource to explain the different commands used in source control
 ### Creating a Blazor Front End
 [YouTube Video: Blazor Course for Beginners by Julio Casal](https://www.youtube.com/watch?v=RBVIclt4sOo&ab_channel=JulioCasal)    
 This course uses VS Code and is very good at explaining how best to use VS Code.
-For examplethe difference between the file explorer and the solution explorer.
+For example explaining the difference between the file explorer and the solution explorer.
 ## Blazor Projects
 1. **MammalsOfTheUK:** is a clone of Eduardo's Blazor 7 Server App with SQLite DB and Mammals Index & Details
 2. **UK_Mammals:** Blazor 8 App with no pages added
